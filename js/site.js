@@ -1,23 +1,3 @@
-// Mobile hamburger nav toggle
-function initNavToggle() {
-  const toggle = document.querySelector('.nav-toggle');
-  const nav = document.querySelector('.nav');
-  if (!toggle || !nav) return;
-  toggle.addEventListener('click', () => {
-    const isOpen = nav.classList.toggle('open');
-    toggle.classList.toggle('open', isOpen);
-    toggle.setAttribute('aria-expanded', isOpen);
-  });
-  // Close nav when a link is clicked (useful for single-page feel)
-  nav.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    });
-  });
-}
-
 async function loadPosts() {
   try {
     const res = await fetch('data/posts.json', { cache: 'no-store' });
@@ -31,12 +11,12 @@ async function loadPosts() {
       listEl.innerHTML = '';
       for (const p of posts) {
         const li = document.createElement('li');
-        const date = new Date(p.date).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: '2-digit' });
+        const date = new Date(p.date + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long' });
         li.innerHTML = `
           <a class="post-item" href="${p.path}">
             <span class="title">${p.title}</span>
-            <span class="meta">${date}</span>
-            <p class="excerpt clamp-3">${p.excerpt || ''}</p>
+            <p class="excerpt">${p.excerpt || ''}</p>
+            <span class="meta">${date}${p.readTime ? ' · ' + p.readTime : ''}</span>
           </a>
         `;
         listEl.appendChild(li);
@@ -291,9 +271,8 @@ async function loadReadingPreview() {
 
 // Run after DOM is ready
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => { initNavToggle(); loadPosts(); loadReading(); loadReadingPreview(); });
+  document.addEventListener('DOMContentLoaded', () => { loadPosts(); loadReading(); loadReadingPreview(); });
 } else {
-  initNavToggle();
   loadPosts();
   loadReading();
   loadReadingPreview();

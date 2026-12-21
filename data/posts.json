@@ -1,23 +1,58 @@
 [
   {
-    "title": "GPU Parallel Programming",
-    "slug": "gpu-parallel-programming-intro",
-    "path": "posts/gpu-parallel-programming-intro.html",
-    "date": "2025-09-26",
-    "excerpt": "Introduction to GPU parallel programming and various frameworks"
+    "title": "Bonsai-8B Model Analysis: Why is this actually fast?",
+    "slug": "bonsai-model-analysis",
+    "path": "posts/bonsai-model-analysis.html",
+    "date": "2026-04-01",
+    "readTime": "15 min read",
+    "excerpt": "A look at Bonsai's 1-bit quantized LLMs and where the speed comes from."
+  },
+  {
+    "title": "Understanding Mixture of Experts in Depth",
+    "slug": "moe-working",
+    "path": "posts/moe-working.html",
+    "date": "2026-03-01",
+    "readTime": "25 min read",
+    "excerpt": "How MoE layers route tokens to experts, and what that means for compute."
+  },
+  {
+    "title": "NVIDIA B200 Architecture: A Breakdown",
+    "slug": "nvidia-b200-architecture",
+    "path": "posts/nvidia-b200-architecture.html",
+    "date": "2026-02-15",
+    "readTime": "25 min read",
+    "excerpt": "What changed in Blackwell, from tensor cores to memory."
+  },
+  {
+    "title": "Knowledge Distillation in Neural Networks and Large Language Models",
+    "slug": "knowledge-distillation-neural-networks",
+    "path": "posts/knowledge-distillation-neural-networks.html",
+    "date": "2026-02-01",
+    "readTime": "30 min read",
+    "excerpt": "Distillation methods for neural networks and LLMs, from soft targets onward."
+  },
+  {
+    "title": "Performance Considerations in Matrix Multiplication",
+    "slug": "performance-matmul",
+    "path": "posts/performance-matmul.html",
+    "date": "2025-11-01",
+    "readTime": "15 min read",
+    "excerpt": "Control divergence, occupancy, memory coalescing, latency hiding and thread coarsening, with matmul as the example."
   },
   {
     "title": "Blocks, Threads, and Kernels",
     "slug": "blocks-threads-kernels",
     "path": "posts/blocks-threads-kernels.html",
     "date": "2025-10-10",
-    "excerpt": "Blocks, threads, kernels and the CUDA execution model"
+    "readTime": "20 min read",
+    "excerpt": "Blocks, threads, kernels and the CUDA execution model."
   },
   {
-    "title": "Bonsai Model Analysis",
-    "slug": "bonsai-model-analysis",
-    "path": "posts/bonsai-model-analysis.html",
-    "date": "2026-04-10",
-    "excerpt": "Analysis of Bonsai 1-bit quantized LLMs"
+    "title": "Intro to Parallel and GPU Programming",
+    "slug": "gpu-parallel-programming-intro",
+    "path": "posts/gpu-parallel-programming-intro.html",
+    "date": "2025-09-26",
+    "readTime": "20 min read",
+    "excerpt": "An introduction to GPU parallel programming and the frameworks around it."
   }
 ]

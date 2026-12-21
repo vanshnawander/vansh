@@ -9,18 +9,7 @@
     <link rel="stylesheet" href="../css/posts/gpu-parallel-programming-intro.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container">
-        <a class="brand" href="../index.html">Vansh Nawander</a>
-        <nav class="nav">
-          <a class="nav-link" href="../index.html">Home</a>
-          <a class="nav-link" href="../about.html">About</a>
-          <a class="nav-link active" href="../blogs.html">Blogs</a>
-          <a class="nav-link" href="../reading.html">Reading</a>
-          <a class="nav-link" href="../contact.html">Contact</a>
-        </nav>
-      </div>
-    </header>
+    <div id="site-header" data-base="../"></div>
 
     <main class="container">
       <article class="post gpu-intro">
@@ -359,10 +348,7 @@ k = blockIdx.z * blockDim.z + threadIdx.z;</code></pre>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <p>© 2026 Vansh Nawander</p>
-      </div>
-    </footer>
+    <div id="site-footer"></div>
+    <script src="../js/components.js"></script>
   </body>
 </html>
