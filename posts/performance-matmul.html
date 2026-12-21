@@ -5,77 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Performance Considerations in Matrix Multiplication</title>
     <meta name="description" content="Exploring performance considerations like control divergence, occupancy, memory coalescing, hiding memory latency, and thread coarsening in GPU programming with matrix multiplication examples." />
-    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/essay.css" />
     <link rel="stylesheet" href="../css/posts/performance-matmul.css" />
   </head>
-  <body>
-    <div id="site-header" data-base="../"></div>
+  <body id="top">
+    <header class="bar"><a href="../index.html" class="name">Vansh Nawander</a><a href="../index.html#notes">Notes</a><a href="../index.html#about">About</a></header>
 
-    <main class="container">
-      <article class="post performance-matmul">
-        <h1>Performance Considerations in Matrix Multiplication</h1>
-        <p class="muted">Published Nov 2025 • ⏱ 15 min read</p>
+    <main>
+      <div class="front"><h1>Performance Considerations in Matrix Multiplication</h1><div class="byline">November 2025 <span>·</span> 15 min read</div></div>
+      <div class="reading"><nav class="contents" aria-label="On this page"><a href="#introduction">Introduction</a><a href="#control-divergence">Control Divergence</a><a href="#occupancy">Occupancy</a><a href="#memory-coalescing">Memory Coalescing</a><a href="#hiding-memory-latency">Hiding Memory Latency</a><a href="#thread-coarsening">Thread Coarsening</a><a href="#applying-concepts-to-tiled-matrix-multiplication">Applying Concepts to Tiled Matrix Multiplication</a><a href="#references">References</a></nav>
+      <article class="prose post performance-matmul">
+      
+        
+        
 
-        <section>
-          <h2>Contents</h2>
-          <ul>
-            <li>Introduction</li>
-            <li>Control Divergence</li>
-            <li>Occupancy</li>
-            <li>Memory Coalescing</li>
-            <li>Hiding Memory Latency</li>
-            <li>Thread Coarsening</li>
-            <li>Applying Concepts to Tiled Matrix Multiplication</li>
-          </ul>
-        </section>
+        
 
         <section>
-          <h2>Introduction</h2>
+          <h2 id="introduction">Introduction</h2>
           <p>In this blog, we'll look at performance considerations in GPU programming, focusing on matrix multiplication as a case study. The reason to choose matrix multiplication is becuase firstly, it is easier to understand, secondly is one of the most parallelizable operation, also it has vast number of applications in graphics processing, deep learning (currently the major attention mechanism), and many more. <br>
           One more thing which matrix multiplication is highly sensitive to memory access patterns and thread organization. and so it becomes a very good example for learning performance optimization concepts espically in GPUs, other things to explore could be fourier transforms, convolution operations, and sorting algorithms.</p>
         </section>
 
         <section>
-          <h2>Control Divergence</h2>
+          <h2 id="control-divergence">Control Divergence</h2>
           <p>Explanation of control divergence.</p>
         </section>
 
         <section>
-          <h2>Occupancy</h2>
+          <h2 id="occupancy">Occupancy</h2>
           <p>Explanation of occupancy.</p>
         </section>
 
         <section>
-          <h2>Memory Coalescing</h2>
+          <h2 id="memory-coalescing">Memory Coalescing</h2>
           <p>Explanation of memory coalescing.</p>
         </section>
 
         <section>
-          <h2>Hiding Memory Latency</h2>
+          <h2 id="hiding-memory-latency">Hiding Memory Latency</h2>
           <p>Explanation of hiding memory latency.</p>
         </section>
 
         <section>
-          <h2>Thread Coarsening</h2>
+          <h2 id="thread-coarsening">Thread Coarsening</h2>
           <p>Explanation of thread coarsening.</p>
         </section>
 
         <section>
-          <h2>Applying Concepts to Tiled Matrix Multiplication</h2>
+          <h2 id="applying-concepts-to-tiled-matrix-multiplication">Applying Concepts to Tiled Matrix Multiplication</h2>
           <p>Explanation of some concepts with tiled matmul examples.</p>
         </section>
-      </article>
+      
 
       <section>
-        <h2>References</h2>
+        <h2 id="references">References</h2>
         <ul>
           <li>Reference 1</li>
           <li>Reference 2</li>
         </ul>
       </section>
+    </article>
+      </div>
     </main>
 
-    <div id="site-footer"></div>
-    <script src="../js/components.js"></script>
+    <footer><span>© 2026 Vansh Nawander</span><a href="../index.html#notes">← Notes</a><a href="#top">Back to top ↑</a></footer>
+    <script src="../js/contents.js"></script>
   </body>
 </html>
