@@ -2,7 +2,7 @@
 % Build from this folder:  pdflatex -jobname=VANSH_PROFILE profile.tex
 \documentclass[a4paper,10pt]{article}
 
-\usepackage[left=0.75in,right=0.75in,top=0.7in,bottom=0.7in]{geometry}
+\usepackage[left=0.6in,right=0.6in,top=0.55in,bottom=0.6in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{charter}
@@ -32,12 +32,12 @@
 
 % Section headings: small caps, accent colour, thin rule
 \titleformat{\section}{\large\scshape\color{accent}}{}{0em}{}[{\color{accent!60}\titlerule}]
-\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
 \titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
 \titlespacing*{\subsection}{0pt}{8pt}{2pt}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
+\setlength{\parskip}{3pt}
 \setlist[itemize]{noitemsep, topsep=2pt, parsep=1pt, leftmargin=1.3em, label={\color{accent}\textbullet}}
 
 % An entry: bold title, right-aligned date, italic second line
@@ -94,18 +94,17 @@ He has also worked on speech recognition. His paper on recognising dysarthric sp
 \section{Education}
 
 \entry{International Institute of Information Technology, Hyderabad}{2025 -- present}{M.S. by Research, Computer Science}
-Language Technologies Research Centre (LTRC). Advisor: Dr.\ Manish Shrivastava.\\
-Coursework: Advanced NLP; Language Models and Agents; Information Retrieval and Extraction; Compilers.
+Language Technologies Research Centre (LTRC). Advisor: Dr.\ Manish Shrivastava. CGPA: 8.3/10.\\
+Coursework: Advanced NLP, Statistical Methods in AI (SMAI), Language Models and Agents, Information Retrieval and Extraction, Compilers.
 
 \medskip
-\entry{International Institute of Information Technology, Hyderabad}{2023 -- 2024}{Certification programme in AI/ML}
+\textbf{International Institute of Information Technology, Hyderabad}, \textit{Certification programme in AI/ML}\hfill{\color{muted}2023 -- 2024}\par
 
 \medskip
-\entry{Vardhaman College of Engineering, Hyderabad}{2020 -- 2024}{B.Tech, Computer Science and Engineering}
-CGPA: 8.95/10.
+\entry{Vardhaman College of Engineering, Hyderabad}{2020 -- 2024}{B.Tech, Computer Science and Engineering \textup{\textperiodcentered{} CGPA: 8.95/10}}
 
 %--- PUBLICATIONS -------------------------------------------------------------
-\section{Publications}
+\section{Publications and Talks}
 
 \begin{enumerate}[label={[\arabic*]}, leftmargin=2em, itemsep=5pt, topsep=2pt]
   \pubitem{\me, C.\ R.\ Nerella, Manish Shrivastava.}
@@ -121,15 +120,10 @@ CGPA: 8.95/10.
 \end{enumerate}
 {\color{muted}One manuscript under review at CVPR 2027.}
 
-%--- TALKS --------------------------------------------------------------------
-\section{Talks}
+\smallskip
 
-\entry{Speech Recognition for Dysarthric Speech: from Large Models to CPU Streaming}{Dec 2026}{Oral, Speech Accessibility Project Challenge 2 Workshop, NeurIPS 2026, Sydney}
-\href{https://vanshnawander.github.io/vansh/files/neurips2026-dysarthric-asr-slides.pdf}{[Slides]}
+\entry{Speech Recognition for Dysarthric Speech: from Large Models to CPU Streaming}{Dec 2026}{Oral, Speech Accessibility Project Challenge 2 Workshop, NeurIPS 2026, Sydney \textup{\href{https://vanshnawander.github.io/vansh/files/neurips2026-dysarthric-asr-slides.pdf}{[Slides]}}}
 
-\medskip
-\entry{Diffusion Language Models}{Sep 2026}{Seminar, Advanced NLP course, IIIT Hyderabad}
-\href{https://vanshnawander.github.io/vansh/files/anlp-seminar-diffusion-language-models-slides.pdf}{[Slides]}
 
 %--- RESEARCH -----------------------------------------------------------------
 \section{Research and Projects}
@@ -203,8 +197,7 @@ LoRA fine-tuning and prompt design for identifying perspective spans in medical 
 
 \begin{tabularx}{\textwidth}{@{}>{\bfseries}l@{\hspace{3ex}}X@{}}
 GPU and systems & CUDA, Triton, C, C++, Nsight Compute, Slurm, Linux \\
-Machine learning & PyTorch, JAX, vLLM, Hugging Face Transformers, LoRA fine-tuning, scikit-learn, NumPy, pandas \\
-LLMs and agents & LangChain, LangGraph, retrieval-augmented generation \\
+Machine learning & PyTorch, JAX, vLLM, Hugging Face Transformers, LoRA fine-tuning, LangGraph, scikit-learn, NumPy \\
 Software & Python, JavaScript, FastAPI, Flask, React, Node.js; MySQL, PostgreSQL, MongoDB, Redis; AWS \\
 \end{tabularx}
 
