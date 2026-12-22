@@ -1,0 +1,211 @@
+% Academic profile of Vansh Nawander.
+% Build from this folder:  pdflatex -jobname=VANSH_PROFILE profile.tex
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[left=0.75in,right=0.75in,top=0.7in,bottom=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{hyperref}
+
+% Colours (rust accent, same as the website)
+\definecolor{accent}{HTML}{943E23}
+\definecolor{muted}{HTML}{5F5A52}
+\hypersetup{colorlinks=true, urlcolor=accent, linkcolor=accent,
+  pdftitle={Vansh Nawander: Academic Profile}, pdfauthor={Vansh Nawander}}
+
+% Footer: name and page number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{muted}Vansh Nawander \textperiodcentered{} Academic profile}
+\fancyfoot[R]{\footnotesize\color{muted}\thepage\ of \pageref{LastPage}}
+
+% Section headings: small caps, accent colour, thin rule
+\titleformat{\section}{\large\scshape\color{accent}}{}{0em}{}[{\color{accent!60}\titlerule}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[itemize]{noitemsep, topsep=2pt, parsep=1pt, leftmargin=1.3em, label={\color{accent}\textbullet}}
+
+% An entry: bold title, right-aligned date, italic second line
+\newcommand{\entry}[3]{\textbf{#1}\hfill{\color{muted}#2}\\\textit{#3}\par}
+\newcommand{\pubitem}[3]{\item #1\\``#2''\\\textit{#3}}
+\newcommand{\job}[2]{\textbf{#1}\hfill{\color{muted}#2}\par\vspace{-\parskip}}
+\newcommand{\me}{\textbf{Vansh Nawander}}
+
+\begin{document}
+
+%--- HEADER -------------------------------------------------------------------
+\begin{minipage}[t]{0.74\textwidth}
+  \vspace{0pt}
+  {\fontsize{24}{28}\selectfont\bfseries Vansh Nawander}\\[6pt]
+  {\large M.S. by Research, Computer Science}\\[2pt]
+  Language Technologies Research Centre (LTRC)\\
+  International Institute of Information Technology, Hyderabad, India\\
+  Advisor: Dr.\ Manish Shrivastava\\[8pt]
+  {\small
+  \href{mailto:vansh.nawander@research.iiit.ac.in}{vansh.nawander@research.iiit.ac.in}\\[2pt]
+  \href{https://vanshnawander.github.io/vansh/}{Website} \;\textperiodcentered\;
+  \href{https://scholar.google.com/citations?user=HDFDdjkAAAAJ&hl=en}{Google Scholar} \;\textperiodcentered\;
+  \href{https://github.com/vanshnawander}{GitHub} \;\textperiodcentered\;
+  \href{https://huggingface.co/vanshnawander}{Hugging Face} \;\textperiodcentered\;
+  \href{https://www.linkedin.com/in/vanshnawander/}{LinkedIn} \;\textperiodcentered\;
+  \href{https://x.com/vanshnawander}{X}}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.2\textwidth}
+  \vspace{0pt}
+  \raggedleft
+  \includegraphics[width=\linewidth]{../images/profile.jpg}
+\end{minipage}
+
+%--- PROFILE ------------------------------------------------------------------
+\section{Profile}
+
+Vansh Nawander is an M.S. by Research student in Computer Science at IIIT Hyderabad, in the Language Technologies Research Centre, advised by Dr.\ Manish Shrivastava. His work is on making deep learning models run faster on less hardware. Most of it is at the level of GPU kernels and inference systems: writing CUDA and Triton kernels, profiling them, and studying how accelerators such as the NVIDIA B200 are built. He is currently learning diffusion models and quantization.
+
+He has also worked on speech recognition. His paper on recognising dysarthric speech, which includes a streaming model that runs on a CPU, was presented as an oral at the Speech Accessibility Project Challenge workshop at NeurIPS 2026. Before graduate school he completed a B.Tech in Computer Science and Engineering at Vardhaman College of Engineering, Hyderabad, and he has worked in industry on CUDA kernels, speech systems, and LLM deployment.
+
+%--- RESEARCH INTERESTS -------------------------------------------------------
+\section{Research Interests}
+
+\begin{itemize}
+  \item \textbf{Efficient inference:} GPU kernels (CUDA, Triton), kernel fusion, and serving systems for large models.
+  \item \textbf{Quantization:} low-precision weights and activations, and what models lose at very low bit widths.
+  \item \textbf{Diffusion models:} including diffusion language models and how to run them efficiently.
+  \item \textbf{Speech recognition:} streaming ASR on CPUs and recognition of atypical (dysarthric) speech.
+  \item \textbf{Agents for systems work:} how well coding agents can write and optimise GPU kernels.
+\end{itemize}
+
+%--- EDUCATION ----------------------------------------------------------------
+\section{Education}
+
+\entry{International Institute of Information Technology, Hyderabad}{2025 -- present}{M.S. by Research, Computer Science}
+Language Technologies Research Centre (LTRC). Advisor: Dr.\ Manish Shrivastava.\\
+Coursework: Advanced NLP; Language Models and Agents; Information Retrieval and Extraction; Compilers.
+
+\medskip
+\entry{International Institute of Information Technology, Hyderabad}{2023 -- 2024}{Certification programme in AI/ML}
+
+\medskip
+\entry{Vardhaman College of Engineering, Hyderabad}{2020 -- 2024}{B.Tech, Computer Science and Engineering}
+CGPA: 8.95/10.
+
+%--- PUBLICATIONS -------------------------------------------------------------
+\section{Publications}
+
+\begin{enumerate}[label={[\arabic*]}, leftmargin=2em, itemsep=5pt, topsep=2pt]
+  \pubitem{\me, C.\ R.\ Nerella, Manish Shrivastava.}
+    {ASR for Dysarthric Speech in the Speech Accessibility Project Challenge.}
+    {Speech Accessibility Project Challenge 2 Workshop, NeurIPS 2026. Oral presentation.}
+    \href{https://neurips.cc/virtual/2026/181059}{[Page]}
+    \href{https://vanshnawander.github.io/vansh/files/neurips2026-dysarthric-asr-slides.pdf}{[Slides]}
+  \pubitem{\me, C.\ R.\ Nerella.}
+    {DataHacks at PerAnsSumm 2025: LoRA-Driven Prompt Engineering for Perspective Aware Span Identification and Summarization.}
+    {CL4Health Workshop, NAACL 2025.}
+    \href{https://aclanthology.org/2025.cl4health-1.33.pdf}{[PDF]}
+    \href{https://aclanthology.org/2025.cl4health-1.33/}{[ACL Anthology]}
+\end{enumerate}
+{\color{muted}One manuscript under review at CVPR 2027.}
+
+%--- TALKS --------------------------------------------------------------------
+\section{Talks}
+
+\entry{Speech Recognition for Dysarthric Speech: from Large Models to CPU Streaming}{Dec 2026}{Oral, Speech Accessibility Project Challenge 2 Workshop, NeurIPS 2026, Sydney}
+\href{https://vanshnawander.github.io/vansh/files/neurips2026-dysarthric-asr-slides.pdf}{[Slides]}
+
+\medskip
+\entry{Diffusion Language Models}{Sep 2026}{Seminar, Advanced NLP course, IIIT Hyderabad}
+\href{https://vanshnawander.github.io/vansh/files/anlp-seminar-diffusion-language-models-slides.pdf}{[Slides]}
+
+%--- RESEARCH -----------------------------------------------------------------
+\section{Research and Projects}
+
+\entry{Streaming ASR for dysarthric speech}{2026}{Speech Accessibility Project Challenge 2, NeurIPS 2026 \textperiodcentered{} with C.\ R.\ Nerella and Manish Shrivastava}
+The challenge asks for recognition of speech from people with Parkinson's disease, ALS, stroke, Down syndrome and cerebral palsy, in two tracks.
+\begin{itemize}
+  \item \textit{GPU track:} compared pretrained ASR models and fine-tuned the strongest (Cohere Transcribe, 2B parameters) with LoRA, bringing development-set WER from 18.9\% to 8.4\%. Full-weight training and reinforcement learning on WER did not improve on this.
+  \item \textit{CPU streaming track:} trained a 114M-parameter cache-aware FastConformer that emits words in real time on a CPU, using the GPU-track model as a teacher, disorder-aware sampling, and several lookaheads in one model. It reaches 13.5\% WER on the development set.
+\end{itemize}
+
+\entry{Fused MoE kernel for NVIDIA B200}{2026}{FlashInfer AI Kernel Generation Contest, agent track, MLSys 2026}
+The agent track studied how well coding agents can optimise CUDA kernels. The resulting Triton kernel for DeepSeek-V3's FP8 Mixture-of-Experts layer runs 1.2--7.4$\times$ faster than the contest reference and passes all 19 benchmark workloads. FP8 weights are promoted to BF16 losslessly to use tensor cores, GEMM and SwiGLU are fused into one kernel, and 96 per-expert launches become 4. \href{https://github.com/vanshnawander/flashinfer-mlsys}{[GitHub]}
+
+\medskip
+\entry{Autonomous research agent}{}{Open-source \textperiodcentered{} agents for ML research}
+An agent that does literature review, code generation and experimental design, runs experiments on Slurm clusters, and writes up reports. Built on Devin and configurable for opencode and other CLI tools. \href{https://github.com/vanshnawander/autonomus-agent}{[GitHub]}
+
+\medskip
+\entry{Perspective-aware summarisation of health answers}{2025}{PerAnsSumm Shared Task, CL4Health Workshop, NAACL 2025}
+LoRA fine-tuning and prompt design for identifying perspective spans in medical community answers and summarising them. Placed 8th in the shared task; described in the system paper above.
+
+%--- EXPERIENCE ---------------------------------------------------------------
+\section{Industry Experience}
+
+\job{CUDA Kernel Expert (part-time), Mercor}{Jul 2026 -- Sep 2026}
+\begin{itemize}
+  \item Converted PyTorch kernels to CUDA kernels with 1.2--15$\times$ speedups over PyTorch.
+  \item Evaluated how well agentic systems help write CUDA kernels.
+\end{itemize}
+
+\job{AI/ML Consultant, Alonzo AI}{Apr 2025 -- Mar 2026}
+\begin{itemize}
+  \item Fine-tuned and deployed ASR and TTS systems.
+  \item Built a speech agent combining recognition, language understanding and synthesis; worked on the backend and NLP search.
+\end{itemize}
+
+\job{AI/ML Engineer, Datazoic}{Oct 2024 -- Jun 2025}
+\begin{itemize}
+  \item Fine-tuned LLMs on A100 servers and deployed them.
+  \item Built RAG question answering over thousands of documents, and LangGraph agents for a CRM platform.
+\end{itemize}
+
+\job{Full-stack Intern, Darwinbox}{Feb 2024 -- May 2024}
+\begin{itemize}
+  \item Built web applications and backend services.
+\end{itemize}
+
+%--- TEACHING AND SERVICE -----------------------------------------------------
+\section{Teaching and Service}
+
+\begin{itemize}
+  \item Teaching Assistant, \textit{Information Retrieval and Extraction}, IIIT Hyderabad, Monsoon 2026.
+  \item Guest lecture on machine learning, Symbiosis College of Engineering, Hyderabad.
+  \item Corporate team, Entrepreneurship Cell (E-Cell), IIIT Hyderabad; helps students brainstorm startup ideas.
+  \item Anchor, TEDxVCE Season 3, \textit{Breakthrough}, Vardhaman College of Engineering, Hyderabad, 2022.
+\end{itemize}
+
+%--- HONORS -------------------------------------------------------------------
+\section{Honors and Awards}
+
+\begin{itemize}
+  \item National Winner, Smart India Hackathon 2023 (problem statement \#1384, Ministry of Commerce \& Industry).
+  \item First Runner-up, Accurate Background Hackathon 2025 (second globally, behind Accurate's internal team).
+  \item 1st and 5th prizes, IndoML Datathon (sponsored by NielsenIQ).
+  \item 8th place, PerAnsSumm Shared Task, CL4Health Workshop at NAACL 2025.
+\end{itemize}
+
+%--- SKILLS -------------------------------------------------------------------
+\section{Technical Skills}
+
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l@{\hspace{3ex}}X@{}}
+GPU and systems & CUDA, Triton, C, C++, Nsight Compute, Slurm, Linux \\
+Machine learning & PyTorch, JAX, vLLM, Hugging Face Transformers, LoRA fine-tuning, scikit-learn, NumPy, pandas \\
+LLMs and agents & LangChain, LangGraph, retrieval-augmented generation \\
+Software & Python, JavaScript, FastAPI, Flask, React, Node.js; MySQL, PostgreSQL, MongoDB, Redis; AWS \\
+\end{tabularx}
+
+\end{document}
