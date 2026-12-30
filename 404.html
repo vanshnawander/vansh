@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found — Vansh Nawander</title>
+<meta name="robots" content="noindex">
+<script>
+// The site used to live at /vansh/. Send old deep links to the same path at the root.
+(function(){
+  var m=location.pathname.match(/^\/vansh(?:\/+(.*))?$/);
+  if(m)location.replace('/'+(m[1]||'').replace(/^[\/\\]+/,'')+location.search+location.hash);
+})();
+if(localStorage.getItem('theme')==='night')document.documentElement.classList.add('night')
+</script>
+<link rel="stylesheet" href="/css/home.css">
+</head>
+<body><main style="display:block;padding:64px 0"><h1>Page not found</h1><p>This page doesn't exist or has moved. <a href="/">Go to the homepage</a>.</p></main></body>
+</html>
