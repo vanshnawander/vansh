@@ -92,18 +92,19 @@
 </section>
 
 <section id="perspective">
-<h2><span class="todo">[A one-line question that ties your work together]</span></h2>
-<p><span class="todo">[Placeholder: two or three short paragraphs on how you think about your research. What draws you to working close to the hardware? What do you look for in a problem?]</span></p>
-<p><span class="todo">[Placeholder: the thread connecting kernels, quantization, and the models you're learning about.]</span></p>
-<!-- TODO: link a research statement once you have one -->
-<a class="read-statement" href="#">Research statement <span class="quiet">(coming soon)</span></a></section>
+<h2>What is the best we can get from a model, given the device and the compute constraints?</h2>
+<p>My goal is to understand <em>intelligence density</em>: how can we achieve maximum intelligence per watt, and per GB of model weights stored? My primary research focus lies at the intersection of systems and large models, making them efficient.</p>
+<p>Today we mostly compress a model and then check what survived. I would like to go the other way: start from the hardware, its memory, bandwidth and power, and estimate the best capabilities that can fit on it.</p>
+<p>To me the most important thing is making AI accessible at a low cost. Good models should not always need a data center. They can run on edge devices and low-end hardware, so that everyone can access them and intelligence is democratized.</p>
+</section>
 
 <section id="outlook" aria-labelledby="open-heading">
 <h2 id="open-heading">Open questions</h2>
-<p class="vision">Here are a few questions I'm reading about and want to work on. <span class="todo">[Edit these to match what you actually want to pursue.]</span></p>
-<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-grid"/></svg><div><h3 class="question">Can discrete diffusion language models be served as cheaply as autoregressive ones?</h3><span class="source">What would kernels and caching look like for a model that refines every token at once?</span></div></div>
-<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-chip"/></svg><div><h3 class="question">How low can precision go before a model loses what it knows?</h3><span class="source">Which parts of a network tolerate 4-bit or 1-bit weights, and which do not?</span></div></div>
-<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-loop"/></svg><div><h3 class="question">Can agents write GPU kernels as well as people do?</h3><span class="source">Where do coding agents fail when the task is a fast, correct CUDA kernel?</span></div><em class="outlook-note">More on this soon</em></div>
+<p class="vision">Here are a few questions I want to work on.</p>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-grid"/></svg><div><h3 class="question">Does the same quantization scheme work for diffusion models, looped models and Mamba?</h3><span class="source">Most compression methods are built around transformers. Which of them carry over, which break, and why?</span></div></div>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-lines"/></svg><div><h3 class="question">How do models store facts, and how can these facts be compressed?</h3><span class="source">If we know which weights carry what, compression can be a choice about what to keep.</span></div></div>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-chip"/></svg><div><h3 class="question">What emerges when you go to scale, and how can we compress it into a very small model?</h3><span class="source">When you go to scale, things suddenly start working. I want to understand what emerges at that point.</span></div></div>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-loop"/></svg><div><h3 class="question">How can agents help in finding gaps and discovering open problems?</h3><span class="source">They are good at pointing out mistakes, but they fail to find real gaps. How do we keep their work verifiable?</span></div><em class="outlook-note">More on this soon</em></div>
 </section>
 
 <section id="notes"><h2>Notes</h2>
@@ -136,7 +137,7 @@
 <li>I'll be at NeurIPS 2026 in Sydney, presenting at the <a href="https://neurips.cc/virtual/2026/competition/137691">Speech Accessibility Project Challenge workshop</a> on ASR for dysarthric speech. If you're attending, come say hi.</li>
 <li>Our fused MoE kernel for B200 runs 1.2–7.4× faster than the reference in the FlashInfer kernel contest at MLSys 2026. <a href="https://github.com/vanshnawander/flashinfer-mlsys">Code</a>.</li>
 <li class="quiet">One paper under review at CVPR 2027.</li>
-<li><span class="todo">[Placeholder: add news items as they happen, newest first.]</span></li>
+<li>I gave a seminar on diffusion language models in the Advanced NLP course at IIIT Hyderabad in September 2026. <a href="files/anlp-seminar-diffusion-language-models-slides.pdf">Slides</a>.</li>
 </ul></section>
 
 <section id="papers" class="entries papers"><h2>Papers</h2>
@@ -181,9 +182,14 @@
 <section id="service" class="list"><h2>Teaching &amp; service</h2>
 <ul>
 <li>Teaching Assistant, <em>Information Retrieval and Extraction</em>, IIIT Hyderabad, Monsoon 2026.</li>
-<li>Guest lecture on machine learning, Symbiosis College of Engineering, Hyderabad, <span class="todo">[month year]</span>.</li>
+<li>Guest lecture on machine learning, Symbiosis College of Engineering, Hyderabad.</li>
 <li>Corporate team, Entrepreneurship Cell (E-Cell), IIIT Hyderabad. I also help students brainstorm startup ideas.</li>
 <li>Anchor, <a href="https://tedxvce.in/past-seasons">TEDxVCE</a> Season 3, <em>Breakthrough</em>, Vardhaman College of Engineering, Hyderabad, 2022.</li>
+</ul></section>
+
+<section id="statement" class="list"><h2>Research statement</h2>
+<ul>
+<li>What I work on and the questions I want to pursue next, in two pages. <a href="files/Vansh-Nawander-Research-Statement.pdf">Read the statement (PDF)</a>.</li>
 </ul></section>
 </article></main>
 
