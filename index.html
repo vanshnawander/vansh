@@ -1,70 +1,198 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Vansh Nawander</title>
-    <meta name="description" content="Personal site of Vansh Nawander — notes, blogs, and reading list." />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <div id="site-header"></div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vansh Nawander — IIIT Hyderabad</title>
+<meta name="description" content="Vansh Nawander is an MS by Research student at IIIT Hyderabad working on GPU kernels, inference, and speech. Research, papers and notes.">
+<link rel="stylesheet" href="css/home.css">
+<script>if(localStorage.getItem('theme')==='night')document.documentElement.classList.add('night')</script>
+</head>
+<body id="top">
 
-    <main class="container home">
-      <section class="hero">
-        <div class="hero-grid">
-          <div class="hero-main">
-            <h1>Hello, I'm Vansh Nawander</h1>
-            <p>
-              I'm a master's student at IIIT Hyderabad (LTRC), advised by Dr. Manish Shrivastava. I'm studying discrete diffusion models and quantization. Here is my <a href="resume/VANSH_RESUME.pdf" target="_blank">CV</a>.
-            </p>
-            <div class="socials" aria-label="Social links">
-              <a class="icon" href="resume/VANSH_RESUME.pdf" target="_blank" rel="noopener" title="CV / Resume" aria-label="CV">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
-              </a>
-              <a class="icon" href="https://github.com/vanshnawander" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.02c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.76.08-.75.08-.75 1.22.09 1.87 1.26 1.87 1.26 1.08 1.85 2.83 1.32 3.52 1 .11-.78.42-1.32.76-1.62-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.51.12-3.15 0 0 1.01-.32 3.3 1.23a11.48 11.48 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.64.24 2.85.12 3.15.77.84 1.24 1.9 1.24 3.22 0 4.61-2.8 5.62-5.47 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.83.57A12 12 0 0 0 12 .5z"/></svg>
-              </a>
-              <a class="icon" href="https://linkedin.com/in/vanshnawander" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.327-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667h-3.554V9h3.414v1.561h.049c.476-.9 1.637-1.852 3.368-1.852 3.601 0 4.266 2.37 4.266 5.456v6.287zM5.337 7.433a2.062 2.062 0 110-4.124 2.062 2.062 0 010 4.124zM7.119 20.452H3.554V9h3.565v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
-              </a>
-              <a class="icon" href="https://x.com/vanshnawander" target="_blank" rel="noopener" title="X (Twitter)" aria-label="X">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.821-5.973 6.821H1.674l7.73-8.827L1.254 2.25H8.08l4.713 6.231 5.451-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"/></svg>
-              </a>
-              <a class="icon" href="mailto:vansh.nawander@research.iiit.ac.in" title="Email" aria-label="Email">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M2 4h20c1.103 0 2 .897 2 2v12c0 1.103-.897 2-2 2H2c-1.103 0-2-.897-2-2V6c0-1.103.897-2 2-2zm0 2v.511l10 6.667 10-6.667V6H2zm20 12V9.489l-10 6.667-10-6.667V18h20z"/></svg>
-              </a>
-            </div>
-          </div>
-          <img class="avatar" src="images/profile.jpg" alt="Photo of Vansh Nawander" width="240" height="240" />
-        </div>
-      </section>
+<!-- Drawings reused as thumbnails. Placeholders: replace with your own figures whenever you like. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="m-grid" viewBox="0 0 160 106">
+    <rect class="s-bg" width="160" height="106" rx="3"/>
+    <g class="s-soft">
+      <rect x="9" y="12" width="22" height="22" rx="2"/><rect x="39" y="12" width="22" height="22" rx="2"/><rect x="99" y="12" width="22" height="22" rx="2"/><rect x="129" y="12" width="22" height="22" rx="2"/>
+      <rect x="9" y="42" width="22" height="22" rx="2"/><rect x="69" y="42" width="22" height="22" rx="2"/><rect x="129" y="42" width="22" height="22" rx="2"/>
+      <rect x="39" y="72" width="22" height="22" rx="2"/><rect x="69" y="72" width="22" height="22" rx="2"/><rect x="99" y="72" width="22" height="22" rx="2"/><rect x="129" y="72" width="22" height="22" rx="2"/>
+    </g>
+    <g class="s-hot"><rect x="69" y="12" width="22" height="22" rx="2"/><rect x="39" y="42" width="22" height="22" rx="2"/><rect x="99" y="42" width="22" height="22" rx="2"/><rect x="9" y="72" width="22" height="22" rx="2"/></g>
+  </symbol>
+  <symbol id="m-wave" viewBox="0 0 160 106">
+    <rect class="s-bg" width="160" height="106" rx="3"/>
+    <g class="s-line"><path d="M16 46v14M26 38v30M36 28v50M46 42v22M56 22v62M66 34v38"/><path d="M104 40v26M114 30v46M124 44v18M134 36v34M144 48v10"/></g>
+    <g class="s-hotline"><path d="M76 48v10M86 40v26M96 50v6"/></g>
+  </symbol>
+  <symbol id="m-lines" viewBox="0 0 160 106">
+    <rect class="s-bg" width="160" height="106" rx="3"/>
+    <rect class="s-hot" x="52" y="45" width="66" height="14" rx="2" opacity=".28"/>
+    <g class="s-line"><path d="M18 24h124M18 38h108M18 52h124M18 66h96M18 80h116"/></g>
+    <path class="s-hotline" d="M56 52h58"/>
+  </symbol>
+  <symbol id="m-loop" viewBox="0 0 160 106">
+    <rect class="s-bg" width="160" height="106" rx="3"/>
+    <g class="s-line"><path d="M80 26 44 78M80 26l36 52M44 78h72"/></g>
+    <circle class="s-hot" cx="80" cy="26" r="10"/><circle class="s-ink" cx="44" cy="78" r="10"/><circle class="s-ink" cx="116" cy="78" r="10"/>
+  </symbol>
+  <symbol id="m-chip" viewBox="0 0 160 106">
+    <rect class="s-bg" width="160" height="106" rx="3"/>
+    <g class="s-line"><path d="M62 18v10M74 18v10M86 18v10M98 18v10M62 78v10M74 78v10M86 78v10M98 78v10M40 40h10M40 53h10M40 66h10M110 40h10M110 53h10M110 66h10"/></g>
+    <rect class="s-soft" x="50" y="28" width="60" height="50" rx="4"/>
+    <rect class="s-hot" x="68" y="41" width="24" height="24" rx="2"/>
+  </symbol>
+  <symbol id="m-route" viewBox="0 0 160 106">
+    <rect class="s-bg" width="160" height="106" rx="3"/>
+    <g class="s-soft"><rect x="104" y="14" width="40" height="16" rx="2"/><rect x="104" y="45" width="40" height="16" rx="2"/><rect x="104" y="76" width="40" height="16" rx="2"/></g>
+    <g class="s-line"><path d="M46 53 104 22M46 53h58M46 53l58 31"/></g>
+    <path class="s-hotline" d="M46 53 104 22M46 53h58"/>
+    <circle class="s-ink" cx="34" cy="53" r="12"/>
+  </symbol>
+</svg>
 
-      <section class="home-section">
-        <h2>What am I obsessed with right now?</h2>
-        <p>
-          I'm still learning diffusion models and world models and getting a grasp of the field. I'm also interested in GPU programming and inference optimization: getting deep learning models to run faster on less hardware. If you want to talk about any of this or work on something together, <a href="mailto:vansh.nawander@research.iiit.ac.in">email me</a>.
-        </p>
-      </section>
+<header>
+<h1><a href="#top" class="mark" aria-label="Vansh Nawander home">Vansh Nawander</a></h1>
+<nav aria-label="Sections"><a href="#questions">Research</a><a href="#notes">Notes</a><a href="#about">Background</a><a href="#news">News</a><a href="#papers">Papers</a><a href="#projects">Projects</a><a href="#talks">Talks</a><a href="resume/VANSH_RESUME.pdf">CV</a></nav>
+<button aria-label="Dark mode" aria-pressed="false" type="button" onclick="var n=document.documentElement.classList.toggle('night');this.setAttribute('aria-pressed',n);localStorage.setItem('theme',n?'night':'day')"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
+</header>
+<script>document.querySelector('header button').setAttribute('aria-pressed',document.documentElement.classList.contains('night'))</script>
 
-      <section class="home-section">
-        <h2>News</h2>
-        <ul class="news-list">
-          <li>
-            <span class="news-when">Dec 2026</span>
-            <span>I'll be at NeurIPS 2026 in Sydney, presenting at the <a href="https://neurips.cc/virtual/2026/competition/137691" target="_blank" rel="noopener">Speech Accessibility Project Challenge workshop</a> on ASR for dysarthric speech. If you're attending, come say hi.</span>
-          </li>
-          <li class="news-quiet">
-            <span class="news-when">Under review</span>
-            <span>Paper at CVPR 2027.</span>
-          </li>
-        </ul>
-      </section>
-    </main>
+<main>
+<div class="intro"><p class="lead">I work on making deep learning models run faster on less&nbsp;hardware.</p></div>
 
-    <div id="site-footer"></div>
-    <script src="js/components.js"></script>
-    <script src="js/site.js"></script>
-  </body>
+<aside aria-label="Contact and profiles">
+<img width="960" height="1280" src="images/profile.jpg" alt="Vansh Nawander">
+<div class="profile">
+<div class="accounts">
+<a href="mailto:vansh.nawander@research.iiit.ac.in"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
+<a href="resume/VANSH_RESUME.pdf"><i class="fas fa-file-lines" aria-hidden="true"></i>CV</a>
+<a href="https://scholar.google.com/citations?user=HDFDdjkAAAAJ&amp;hl=en"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+<a href="https://github.com/vanshnawander"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+<a href="https://huggingface.co/vanshnawander"><i class="hf" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.2 4.2 0 0 0 7 0"/><circle cx="9" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r=".9" fill="currentColor" stroke="none"/></svg></i>Hugging Face</a>
+<a href="https://www.linkedin.com/in/vanshnawander/"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+<a href="https://x.com/vanshnawander"><i class="fab fa-x-twitter" aria-hidden="true"></i>X</a>
+</div>
+<div class="info"><ul>
+<li><i class="fas fa-graduation-cap" aria-hidden="true"></i>MS by Research, IIIT Hyderabad</li>
+<li><i class="fas fa-location-dot" aria-hidden="true"></i>Hyderabad, India</li>
+</ul></div>
+</div>
+</aside>
+
+<article>
+<p class="process">Most of my work is at the level of <em>GPU kernels</em> and inference systems. I'm also learning diffusion models and quantization, and I've worked on speech recognition.</p>
+<p class="impact">My <a href="https://neurips.cc/virtual/2026/181059">NeurIPS 2026 workshop paper</a> (oral) is on streaming speech recognition for dysarthric speech that runs on a CPU. I'm a master's student at IIIT Hyderabad (<a href="https://ltrc.iiit.ac.in/">LTRC</a>), advised by Dr. Manish Shrivastava.</p>
+
+<section id="questions"><h2>Selected research</h2>
+<div class="work-row">
+<svg class="art" aria-hidden="true"><use href="#m-wave"/></svg>
+<div><a class="question" href="https://neurips.cc/virtual/2026/181059">Can streaming speech recognition for dysarthric speech run on a CPU?</a><span class="source"><span class="primary-title">Streaming ASR for dysarthric speech</span> <span class="research-venue">NeurIPS 2026 workshop</span>: Speech Accessibility Project Challenge, oral</span></div></div>
+</section>
+
+<section id="perspective">
+<h2>What is the best we can get from a model, given the device and the compute constraints?</h2>
+<p>My goal is to understand <em>intelligence density</em>: how can we achieve maximum intelligence per watt, and per GB of model weights stored? My primary research focus lies at the intersection of systems and large models, making them efficient.</p>
+<p>Today we mostly compress a model and then check what survived. I would like to go the other way: start from the hardware, its memory, bandwidth and power, and estimate the best capabilities that can fit on it.</p>
+<p>To me the most important thing is making AI accessible at a low cost. Good models should not always need a data center. They can run on edge devices and low-end hardware, so that everyone can access them and intelligence is democratized.</p>
+</section>
+
+<section id="outlook" aria-labelledby="open-heading">
+<h2 id="open-heading">Open questions</h2>
+<p class="vision">Here are a few questions I want to work on.</p>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-grid"/></svg><div><h3 class="question">Does the same quantization scheme work for diffusion models, looped models and Mamba?</h3><span class="source">Most compression methods are built around transformers. Which of them carry over, which break, and why?</span></div></div>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-lines"/></svg><div><h3 class="question">How do models store facts, and how can these facts be compressed?</h3><span class="source">If we know which weights carry what, compression can be a choice about what to keep.</span></div></div>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-chip"/></svg><div><h3 class="question">What emerges when you go to scale, and how can we compress it into a very small model?</h3><span class="source">When you go to scale, things suddenly start working. I want to understand what emerges at that point.</span></div></div>
+<div class="work-row"><svg class="art" aria-hidden="true"><use href="#m-loop"/></svg><div><h3 class="question">How can agents help in finding gaps and discovering open problems?</h3><span class="source">They are good at pointing out mistakes, but they fail to find real gaps. How do we keep their work verifiable?</span></div><em class="outlook-note">More on this soon</em></div>
+</section>
+
+<section id="notes"><h2>Notes</h2>
+<p class="notebook-opening">I write about GPU programming and model internals, mostly as a way to learn them.</p>
+<a class="note-preview" href="posts/bonsai-model-analysis.html">
+<svg class="art" aria-hidden="true"><use href="#m-chip"/></svg>
+<span><span class="note-title">Bonsai-8B Model Analysis: Why is this actually fast?</span>
+<span class="note-deck">A look at Bonsai's 1-bit quantized LLMs and where the speed comes from.</span>
+<span class="note-meta"><time datetime="2026-04">April 2026</time> · 15 min read</span></span></a>
+<a class="note-preview" href="posts/blocks-threads-kernels.html">
+<svg class="art" aria-hidden="true"><use href="#m-chip"/></svg>
+<span><span class="note-title">Blocks, Threads, and Kernels</span>
+<span class="note-deck">Blocks, threads, warps and the CUDA execution model.</span>
+<span class="note-meta"><time datetime="2025-10">October 2025</time> · 20 min read</span></span></a>
+<a class="note-preview" href="posts/gpu-parallel-programming-intro.html">
+<svg class="art" aria-hidden="true"><use href="#m-loop"/></svg>
+<span><span class="note-title">Intro to Parallel and GPU Programming</span>
+<span class="note-deck">An introduction to GPU parallel programming and the frameworks around it.</span>
+<span class="note-meta"><time datetime="2025-09">September 2025</time> · 20 min read</span></span></a>
+</section>
+
+<section id="about"><h2>Background</h2>
+<p>I'm Vansh, an MS by Research student in Computer Science at <a href="https://www.iiit.ac.in/">IIIT Hyderabad</a>, in the Language Technologies Research Centre (LTRC), advised by Dr. Manish Shrivastava. Before that I did a B.Tech in Computer Science and Engineering at Vardhaman College of Engineering, Hyderabad (2020–2024).</p>
+<p>Most of my time goes into GPU programming and inference: writing CUDA and Triton kernels, profiling them with Nsight Compute, and reading about how hardware like the B200 is put together. I'm also learning diffusion models and world models. I'm a teaching assistant for Information Retrieval and Extraction at IIIT Hyderabad.</p>
+<p>Outside the lab, I've written CUDA kernels part-time at Mercor, built speech systems as a consultant at Alonzo AI, and fine-tuned and deployed LLMs as an engineer at Datazoic. In my free time I read manhwa and watch anime. If you want to talk about any of this or work on something together, <a href="mailto:vansh.nawander@research.iiit.ac.in">email me</a>.</p>
+</section>
+
+<section id="news"><h2>News</h2>
+<ul>
+<li>I'll be at NeurIPS 2026 in Sydney, presenting at the <a href="https://neurips.cc/virtual/2026/competition/137691">Speech Accessibility Project Challenge workshop</a> on ASR for dysarthric speech. If you're attending, come say hi.</li>
+<li>Our fused MoE kernel for B200 runs 1.2–7.4× faster than the reference in the FlashInfer kernel contest at MLSys 2026. <a href="https://github.com/vanshnawander/flashinfer-mlsys">Code</a>.</li>
+<li class="quiet">One paper under review at CVPR 2027.</li>
+<li>I gave a seminar on diffusion language models in the Advanced NLP course at IIIT Hyderabad in September 2026. <a href="files/anlp-seminar-diffusion-language-models-slides.pdf">Slides</a>.</li>
+</ul></section>
+
+<section id="papers" class="entries papers"><h2>Papers</h2>
+<ul>
+<li class="illustrated"><span class="plate"><svg class="art" aria-hidden="true"><use href="#m-wave"/></svg></span><a class="work-title" href="https://neurips.cc/virtual/2026/181059">ASR for Dysarthric Speech in the Speech Accessibility Project Challenge</a><div class="work-meta"><small> <strong><u>Vansh Nawander</u></strong>, C. R. Nerella, Manish Shrivastava<br> <em class="venue">Speech Accessibility Project Challenge 2, NeurIPS 2026 · Oral</em><br> <a href="https://neurips.cc/virtual/2026/181059">Page</a> · <a href="files/neurips2026-dysarthric-asr-slides.pdf">Slides</a></small></div>
+</li>
+<li class="illustrated"><span class="plate"><svg class="art" aria-hidden="true"><use href="#m-lines"/></svg></span><a class="work-title" href="https://aclanthology.org/2025.cl4health-1.33/">DataHacks at PerAnsSumm 2025: LoRA-Driven Prompt Engineering for Perspective Aware Span Identification and Summarization</a><div class="work-meta"><small> <strong><u>Vansh Nawander</u></strong>, C. R. Nerella<br> <em class="venue">CL4Health Workshop, NAACL 2025</em><br> <a href="https://aclanthology.org/2025.cl4health-1.33.pdf">PDF</a> · <a href="https://aclanthology.org/2025.cl4health-1.33/">ACL Anthology</a></small></div>
+</li>
+</ul>
+<p class="quiet notes-soon">One manuscript under review at CVPR 2027.</p>
+</section>
+
+<section id="projects" class="entries projects"><h2>Selected projects</h2>
+<ul>
+<li class="illustrated"><a class="plate" href="https://github.com/vanshnawander/flashinfer-mlsys" aria-label="Open project — Fused MoE kernel for NVIDIA B200"><svg class="art" aria-hidden="true"><use href="#m-route"/></svg></a><a class="work-title" href="https://github.com/vanshnawander/flashinfer-mlsys">Fused MoE Kernel for NVIDIA B200</a><div class="work-meta"><small><em>FlashInfer AI Kernel Generation Contest, agent track · MLSys 2026</em></small><br><div><small>A Triton kernel for DeepSeek-V3's FP8-quantized Mixture-of-Experts layer. It runs 1.2–7.4× faster than the contest reference and passes all 19 benchmark workloads. FP8 weights are promoted to BF16 losslessly to use tensor cores, GEMM and SwiGLU are fused into one kernel, and 96 per-expert launches become 4.</small></div><p><small><a href="https://github.com/vanshnawander/flashinfer-mlsys">GitHub</a></small></p></div>
+</li>
+<li class="illustrated"><a class="plate" href="https://github.com/vanshnawander/autonomus-agent" aria-label="Open project — Autonomous Research Agent"><svg class="art" aria-hidden="true"><use href="#m-loop"/></svg></a><a class="work-title" href="https://github.com/vanshnawander/autonomus-agent">Autonomous Research Agent</a><div class="work-meta"><small><em>Open-source · Agents for ML research</em></small><br><div><small>An agent that does literature review, code generation, and experimental design, runs experiments on Slurm clusters, and writes up reports. Built on Devin; can be configured for opencode and other CLI tools.</small></div><p><small><a href="https://github.com/vanshnawander/autonomus-agent">GitHub</a></small></p></div>
+</li>
+</ul></section>
+
+<section id="experience" class="entries projects"><h2>Industry experience</h2>
+<ul>
+<li class="illustrated"><span class="plate"><svg class="art" aria-hidden="true"><use href="#m-chip"/></svg></span><em class="work-title">CUDA Kernel Expert (part-time)</em><div class="work-meta"><small><em>Mercor · Jul 2026 – Sep 2026</em></small><br><div><small>Converted PyTorch kernels to CUDA kernels with 1.2–15× speedups over PyTorch, and evaluated how well agentic systems help write CUDA kernels.</small></div></div></li>
+<li class="illustrated"><span class="plate"><svg class="art" aria-hidden="true"><use href="#m-wave"/></svg></span><em class="work-title">AI/ML Consultant</em><div class="work-meta"><small><em>Alonzo AI · Apr 2025 – Mar 2026</em></small><br><div><small>Fine-tuned and deployed ASR and TTS systems, built a speech agent combining recognition, language understanding and synthesis, and worked on backend and NLP search.</small></div></div></li>
+<li class="illustrated"><span class="plate"><svg class="art" aria-hidden="true"><use href="#m-lines"/></svg></span><em class="work-title">AI/ML Engineer</em><div class="work-meta"><small><em>Datazoic · Oct 2024 – Jun 2025</em></small><br><div><small>Fine-tuned LLMs on A100 servers and deployed them, built RAG question answering over thousands of documents, and built LangGraph agents for a CRM platform.</small></div></div></li>
+<li class="illustrated"><span class="plate"><svg class="art" aria-hidden="true"><use href="#m-grid"/></svg></span><em class="work-title">Full-stack Intern</em><div class="work-meta"><small><em>Darwinbox · Feb 2024 – May 2024</em></small><br><div><small>Web applications and backend services.</small></div></div></li>
+</ul></section>
+
+<section id="talks" class="entries"><h2>Talks</h2>
+<ul>
+<li><em>Speech Recognition for Dysarthric Speech: from Large Models to CPU Streaming</em><br> <small>Oral, Speech Accessibility Project Challenge 2 workshop, <a href="https://neurips.cc/virtual/2026/competition/137691">NeurIPS 2026</a>, Sydney · Dec. 2026 · <a href="files/neurips2026-dysarthric-asr-slides.pdf">[Slides]</a></small></li>
+<li><em>Diffusion Language Models</em><br> <small>Seminar, Advanced NLP course, IIIT Hyderabad · Sep. 30, 2026 · <a href="files/anlp-seminar-diffusion-language-models-slides.pdf">[Slides]</a></small></li>
+</ul></section>
+
+<section id="honors" class="list"><h2>Honors</h2>
+<ul>
+<li>National Winner, Smart India Hackathon 2023 (problem statement #1384, Ministry of Commerce &amp; Industry).</li>
+<li>First Runner-up, Accurate Background Hackathon 2025 (second globally, behind Accurate's internal team).</li>
+<li>1st and 5th prizes, IndoML Datathon (sponsored by NIQ).</li>
+</ul></section>
+
+<section id="service" class="list"><h2>Teaching &amp; service</h2>
+<ul>
+<li>Teaching Assistant, <em>Information Retrieval and Extraction</em>, IIIT Hyderabad, Monsoon 2026.</li>
+<li>Guest lecture on machine learning, Symbiosis College of Engineering, Hyderabad.</li>
+<li>Corporate team, Entrepreneurship Cell (E-Cell), IIIT Hyderabad. I also help students brainstorm startup ideas.</li>
+<li>Anchor, <a href="https://tedxvce.in/past-seasons">TEDxVCE</a> Season 3, <em>Breakthrough</em>, Vardhaman College of Engineering, Hyderabad, 2022.</li>
+</ul></section>
+
+<section id="statement" class="list"><h2>Research statement</h2>
+<ul>
+<li>What I work on and the questions I want to pursue next, in two pages. <a href="files/Vansh-Nawander-Research-Statement.pdf">Read the statement (PDF)</a>.</li>
+</ul></section>
+</article></main>
+
+<footer><span>© 2026 Vansh Nawander</span><a href="resume/VANSH_RESUME.pdf">CV</a><a href="#top">Back to top ↑</a></footer>
+</body>
 </html>
